@@ -1,16 +1,38 @@
-<img src="https://github.com/byteprinthq/.github/raw/main/profile/logo.png" width="72" height="72" alt="Byteprint">
+<p align="center">
+  <img src="https://github.com/byteprinthq/.github/raw/main/profile/banner.png" alt="Byteprint, extensions for Pterodactyl v2" width="100%">
+</p>
 
-# Byteprint
+<p align="center">
+  <a href="#install">Install</a> &nbsp;&nbsp;
+  <a href="https://github.com/byteprinthq/byteprint">The tool</a> &nbsp;&nbsp;
+  <a href="https://github.com/byteprinthq/roost">The look</a> &nbsp;&nbsp;
+  <a href="#extensions">40 extensions</a> &nbsp;&nbsp;
+  <a href="https://github.com/byteprinthq/starter">Build your own</a> &nbsp;&nbsp;
+  <a href="#بالعربية">العربية</a>
+</p>
 
-Install, update and undo extensions and themes for **Pterodactyl v2** with one command, or build your own. By [Zrzur](https://zrzur.com).
+## What Byteprint is
 
-> **Not released yet.** The first version is being tested. The commands below work from the day of the first release.
+Byteprint adds things to your **Pterodactyl v2** panel, and takes them away again. One command, `byp`, installs an extension, looks at your panel afterwards, and puts everything back if the panel does not answer any more.
 
-## Install something
+- **40 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
+- **Roost**, a complete new look, with a studio where you press any part of the panel and change it
+- **A way back** before every change: `byp undo`
+- **A kit for builders**: start, try and pack your own extension
+- **Seven languages** in every extension: English, Arabic, German, French, Spanish, Russian and Chinese
 
-    byp install https://github.com/byteprinthq/saves
+It is free. There is no paid part, no advertising and no tracking.
 
-`byp` checks the file, saves a way back, installs, and looks at your panel. If the panel is worse afterwards, everything goes back.
+## Install
+
+On the Linux machine your panel is on, installed directly or in Docker:
+
+    curl -fsSL https://github.com/byteprinthq/byteprint/releases/latest/download/install.sh | sh
+
+Then take what you like, with the address of its page or by its name:
+
+    byp install https://github.com/byteprinthq/roost
+    byp install saves
 
 | You want | You type |
 |---|---|
@@ -20,11 +42,25 @@ Install, update and undo extensions and themes for **Pterodactyl v2** with one c
 | An extension gone | `byp remove saves` |
 | To know what is wrong | `byp doctor` |
 
-Start with the tool: [byteprint](https://github.com/byteprinthq/byteprint). To build your own: [starter](https://github.com/byteprinthq/starter).
+Everything comes from the releases in this organisation. What was tested, and what not yet, stands in the [README of the tool](https://github.com/byteprinthq/byteprint#good-to-know-before-you-start).
+
+## Roost, the look
+
+Every server is a world of its own. The sun is up while it runs, and it is night when it is off.
+
+<a href="https://github.com/byteprinthq/roost"><img src="https://github.com/byteprinthq/roost/raw/main/art/server.webp" alt="A server page in Roost, with a landscape, numbers and the console" width="100%"></a>
+
+**Loupe** is its studio. Your real panel is in the middle. Press something, change it, and save when you like it. Nobody sees it before that.
+
+<a href="https://github.com/byteprinthq/roost"><img src="https://github.com/byteprinthq/roost/raw/main/art/loupe.webp" alt="The studio Loupe: designs on the left, the real panel beside them" width="100%"></a>
+
+Right to left in Arabic, and made for the phone too:
+
+<p align="center"><a href="https://github.com/byteprinthq/roost"><img src="https://github.com/byteprinthq/roost/raw/main/art/arabic.webp" alt="The servers in Arabic, from right to left" width="68%"></a> <a href="https://github.com/byteprinthq/roost"><img src="https://github.com/byteprinthq/roost/raw/main/art/phone.webp" alt="The servers on a phone" width="26%"></a></p>
 
 ## Extensions
 
-Every one has its own repository with pictures, an explanation and what it cannot do. All speak English, Arabic, German, French, Spanish, Russian and Chinese.
+Each has a repository with a picture of every feature, what it needs, and what it cannot do. All of them are shown in Roost and also work with the look the panel comes with.
 
 ### For every server
 
@@ -97,12 +133,52 @@ Every one has its own repository with pictures, an explanation and what it canno
 | [Seasons](https://github.com/byteprinthq/seasons) | Dress your panel for Ramadan, both Eids, Christmas, New Year and 25 more celebrations, or for the season. The right days come by themselves, and everybody can switch it off. |
 | [Languages](https://github.com/byteprinthq/languages) | The whole panel in seven languages, right to left for Arabic, and every text yours to change. |
 
-## بالعربية
+## Who builds Byteprint
 
-<div dir="rtl">
+Byteprint is a volunteer project, like [Zrzur](https://zrzur.com), the open-source chat platform it comes from. It was started in December 2026 by the founder of Zrzur, who works on both alongside school and pays the costs personally. There is no company behind it, no salary and no full-time team.
 
-بايت‌برنت أداة لتثبيت الإضافات والسمات في لوحة Pterodactyl v2 وتحديثها والتراجع عنها بأمر واحد. تفحص الأداة الملف وتحفظ نقطة رجوع قبل كل تغيير، وتعيد لوحتك كما كانت إن ساءت حالها. من فريق زرزور.
+What this means for you:
 
-</div>
+- An update, a fix or an answer can take a while. We read every report.
+- We do not promise dates we cannot keep. A version comes out when it was tested.
+- We say openly what was not tried yet. Every page has a part about its limits.
+
+Thank you to everyone who tries it, reports a problem, corrects a translation or tells a friend. If you want to help with the running costs: [Zrzur on Ko-fi](https://ko-fi.com/zrzur).
+
+## Take part
+
+- **Something does not work?** Open an issue in the repository it belongs to. `byp doctor` tells you what to write.
+- **Found a security problem?** Do not open an issue. Follow the [security policy](https://github.com/byteprinthq/.github/blob/main/SECURITY.md).
+- **Want to change something?** Read the [guide](https://github.com/byteprinthq/.github/blob/main/CONTRIBUTING.md) first.
+- **Want to talk?** Join the [Zrzur server](https://zrzur.cc/zrzur).
+
+## Licence
+
+You may use Byteprint for free, also on a panel you earn money with, read all of the code and change it for yourself. You may not sell it, sell a changed version, or offer something in its place. The [starter](https://github.com/byteprinthq/starter) is MIT: what you build with it is yours.
 
 Byteprint is an independent project. It is not made or supported by the Pterodactyl project.
+
+## بالعربية
+
+<div dir="rtl" align="right">
+
+### ما هو بايت‌برنت
+
+بايت‌برنت يضيف إلى لوحة **Pterodactyl v2** ما ينقصها، ويزيله متى أردت. أمر واحد هو <code>byp</code> يثبّت الإضافة، ثم يفحص لوحتك، ويعيد كل شيء كما كان إن توقفت اللوحة عن الاستجابة.
+
+- إضافات للملفات والعوالم والنسخ الاحتياطية واللاعبين والنطاقات والتذاكر وغيرها، ولكل منها صفحة وصور
+- مظهر كامل جديد اسمه Roost، مع استوديو تضغط فيه على أي جزء من اللوحة وتغيّره
+- نقطة رجوع قبل كل تغيير
+- سبع لغات، والعربية من اليمين إلى اليسار في كل صفحة
+
+وهو مجاني، بلا أجزاء مدفوعة ولا إعلانات ولا تتبّع.
+
+### من يبني بايت‌برنت
+
+بايت‌برنت مشروع تطوعي مثل [زرزور](https://zrzur.com)، منصة المحادثة مفتوحة المصدر التي خرج منها. بدأه مؤسس زرزور في ديسمبر 2026، ويعمل على المشروعين إلى جانب دراسته، ويتحمّل التكاليف شخصيًا. لا تقف خلفه شركة ولا فريق متفرغ، ولا راتب فيه.
+
+لذلك قد يتأخر أحيانًا تحديث أو إصلاح أو رد، لكننا نقرأ كل بلاغ. ولا نعد بمواعيد لا نستطيع الوفاء بها، ونكتب بوضوح ما لم نجرّبه بعد.
+
+شكرًا لكل من يجرّب المشروع أو يبلّغ عن خطأ أو يصحّح ترجمة أو يخبر صديقًا.
+
+</div>
