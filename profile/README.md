@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/byteprinthq/.github/main/profile/logo.png" width="72" height="72" alt="Byteprint">
+<img src="https://github.com/byteprinthq/.github/raw/main/profile/logo.png" width="72" height="72" alt="Byteprint">
 
 # Byteprint
 
