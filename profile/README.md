@@ -6,7 +6,7 @@
   <a href="#install">Install</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/byteprint">The tool</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/roost">The look</a> &nbsp;&nbsp;
-  <a href="#extensions">40 extensions</a> &nbsp;&nbsp;
+  <a href="#extensions">41 extensions</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/starter">Build your own</a> &nbsp;&nbsp;
   <a href="#بالعربية">العربية</a>
 </p>
@@ -15,7 +15,7 @@
 
 Byteprint adds things to your **Pterodactyl v2** panel, and takes them away again. One command, `byp`, installs an extension, looks at your panel afterwards, and puts everything back if the panel does not answer any more.
 
-- **40 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
+- **41 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
 - **Roost**, a complete new look, with a studio where you press any part of the panel and change it
 - **A way back** before every change: `byp undo`
 - **A kit for builders**: start, try and pack your own extension
@@ -109,6 +109,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 | [Staff](https://github.com/byteprinthq/staff) | Your helpers get exactly the rights they need, and not one more. Everything they do is written down. |
 | [Support](https://github.com/byteprinthq/support) | People ask for help inside the panel, and your team answers there, without a second program. |
 | [News](https://github.com/byteprinthq/news) | Tell people about news, planned work and trouble where they look anyway, and show guests on a status page whether a node answers. |
+| [Pages](https://github.com/byteprinthq/pages) | Your own pages for the panel: imprint, privacy, terms, rules and help, linked where people look, with agreement when you ask for it. |
 | [Zrzur Bot](https://github.com/byteprinthq/zrzurbot) | Look after your game servers from your Zrzur chat server: commands, buttons, live cards and messages when something goes wrong. |
 | [Helper](https://github.com/byteprinthq/helper) | Ask why your server does not start and get an answer that fits it. Repairs are shown first and happen only when you press. |
 
