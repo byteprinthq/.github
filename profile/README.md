@@ -135,7 +135,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 
 ## Who builds Byteprint
 
-Byteprint is a volunteer project, like [Zrzur](https://zrzur.com), the open-source chat platform it comes from. It was started in December 2026 by the founder of Zrzur, who works on both alongside school and pays the costs personally. There is no company behind it, no salary and no full-time team.
+Byteprint is a volunteer project, like [Zrzur](https://zrzur.com), the open-source chat platform it comes from. It was started in December 2026 by the founder of Zrzur, who works on both alongside school and pays the costs personally. It belongs to [zrzur.com](https://zrzur.com). There is no company behind it, no salary and no full-time team.
 
 What this means for you:
 
@@ -154,7 +154,7 @@ Thank you to everyone who tries it, reports a problem, corrects a translation or
 
 ## Licence
 
-You may use Byteprint for free, also on a panel you earn money with, read all of the code and change it for yourself. You may not sell it, sell a changed version, or offer something in its place. The [starter](https://github.com/byteprinthq/starter) is MIT: what you build with it is yours.
+Everything here belongs to [Zrzur](https://zrzur.com) and comes under its licence, [PolyForm Perimeter 1.0.0](https://github.com/byteprinthq/byteprint/blob/main/LICENSE). You may use Byteprint for free, also on a panel you earn money with, read all of the code and change it for yourself. You may not sell it, sell a changed version, or offer something in its place. The [starter](https://github.com/byteprinthq/starter) is MIT: what you build with it is yours.
 
 Byteprint is an independent project. It is not made or supported by the Pterodactyl project.
 
