@@ -1,0 +1,8 @@
+name: An idea
+description: Something you miss, or something that could be better.
+body:
+  - type: textarea
+    attributes: { label: What do you want to do, description: "The thing itself, not yet how it should look." }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: How do you do it today }
