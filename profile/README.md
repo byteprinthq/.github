@@ -7,7 +7,7 @@
   <a href="https://byteprinthq.github.io/">Website with pictures</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/byteprint">The tool</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/roost">The look</a> &nbsp;&nbsp;
-  <a href="#extensions">46 extensions</a> &nbsp;&nbsp;
+  <a href="#extensions">47 extensions</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/starter">Build your own</a> &nbsp;&nbsp;
   <a href="#بالعربية">العربية</a>
 </p>
@@ -16,7 +16,7 @@
 
 Byteprint adds things to your **Pterodactyl v2** panel, and takes them away again. One command, `byp`, installs an extension, looks at your panel afterwards, and puts everything back if the panel does not answer any more.
 
-- **46 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
+- **47 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
 - **Roost**, a complete new look, with a studio where you press any part of the panel and change it
 - **A way back** before every change: `byp undo`
 - **A kit for builders**: start, try and pack your own extension
@@ -74,6 +74,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 | [Console Tools](https://github.com/byteprinthq/commands) | A console you like to use: own buttons for commands, suggestions while you type, search, colours, and a small console on every page. |
 | [Config](https://github.com/byteprinthq/config) | The settings files of a game server as clear forms, for Minecraft, Rust, ARK, Palworld and more. |
 | [Automation](https://github.com/byteprinthq/automation) | When this happens, do that: rules for a server, put together by choosing. |
+| [Planner](https://github.com/byteprinthq/planner) | A calendar of everything that runs by itself on your servers, schedules in plain words, and planned maintenance from the warning to the check. |
 | [Templates](https://github.com/byteprinthq/templates) | Save a finished game server as a template, with its settings, plugins and start, and make new servers from it. Passwords and keys stay out. |
 | [Backups](https://github.com/byteprinthq/backups-plus) | Encrypted backups that only save what changed, with single files to bring back, a plan and regular checks. |
 | [Databases](https://github.com/byteprinthq/databases-plus) | Work with the databases of a server in the panel: look into tables, change rows, run SQL, import, export and copy. |
