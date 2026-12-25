@@ -7,7 +7,7 @@
   <a href="https://byteprinthq.github.io/">Website with pictures</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/byteprint">The tool</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/roost">The look</a> &nbsp;&nbsp;
-  <a href="#extensions">43 extensions</a> &nbsp;&nbsp;
+  <a href="#extensions">44 extensions</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/starter">Build your own</a> &nbsp;&nbsp;
   <a href="#بالعربية">العربية</a>
 </p>
@@ -16,7 +16,7 @@
 
 Byteprint adds things to your **Pterodactyl v2** panel, and takes them away again. One command, `byp`, installs an extension, looks at your panel afterwards, and puts everything back if the panel does not answer any more.
 
-- **43 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
+- **44 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
 - **Roost**, a complete new look, with a studio where you press any part of the panel and change it
 - **A way back** before every change: `byp undo`
 - **A kit for builders**: start, try and pack your own extension
@@ -99,6 +99,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 | [Tools for FiveM](https://github.com/byteprinthq/cfxtools) | Resources, permissions, people and builds of a FiveM or RedM server, without editing files by hand. |
 | [Tools for Rust](https://github.com/byteprinthq/rusttools) | Wipes by plan and at once, plugins, settings, people and quick actions for Rust servers. |
 | [Tools for Satisfactory](https://github.com/byteprinthq/satisfactorytools) | Claim the server, see how it is, keep its saves safe and change its settings, through the game's own API. |
+| [Terraria](https://github.com/byteprinthq/terraria) | Everything a Terraria server needs in one place: settings as forms, players and bans, worlds with a way back, mods and plugins, versions and events. |
 | [Tools for Project Zomboid](https://github.com/byteprinthq/zomboidtools) | Workshop mods in step, sandbox rules as a form, people, world resets with a way back and restarts for Project Zomboid servers. |
 
 ### Sign-in and people
