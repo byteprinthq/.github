@@ -7,7 +7,7 @@
   <a href="https://byteprinthq.github.io/">Website with pictures</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/byteprint">The tool</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/roost">The look</a> &nbsp;&nbsp;
-  <a href="#extensions">44 extensions</a> &nbsp;&nbsp;
+  <a href="#extensions">46 extensions</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/starter">Build your own</a> &nbsp;&nbsp;
   <a href="#بالعربية">العربية</a>
 </p>
@@ -16,7 +16,7 @@
 
 Byteprint adds things to your **Pterodactyl v2** panel, and takes them away again. One command, `byp`, installs an extension, looks at your panel afterwards, and puts everything back if the panel does not answer any more.
 
-- **44 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
+- **46 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
 - **Roost**, a complete new look, with a studio where you press any part of the panel and change it
 - **A way back** before every change: `byp undo`
 - **A kit for builders**: start, try and pack your own extension
@@ -74,6 +74,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 | [Console Tools](https://github.com/byteprinthq/commands) | A console you like to use: own buttons for commands, suggestions while you type, search, colours, and a small console on every page. |
 | [Config](https://github.com/byteprinthq/config) | The settings files of a game server as clear forms, for Minecraft, Rust, ARK, Palworld and more. |
 | [Automation](https://github.com/byteprinthq/automation) | When this happens, do that: rules for a server, put together by choosing. |
+| [Templates](https://github.com/byteprinthq/templates) | Save a finished game server as a template, with its settings, plugins and start, and make new servers from it. Passwords and keys stay out. |
 | [Backups](https://github.com/byteprinthq/backups-plus) | Encrypted backups that only save what changed, with single files to bring back, a plan and regular checks. |
 | [Databases](https://github.com/byteprinthq/databases-plus) | Work with the databases of a server in the panel: look into tables, change rows, run SQL, import, export and copy. |
 | [Importer](https://github.com/byteprinthq/importer) | Move a server here from another host: from another panel, SFTP, FTP, an archive or git, with a check at the end. |
@@ -98,6 +99,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 | [Tools for ARK](https://github.com/byteprinthq/arktools) | Map, mods, rates, players, wipes and clusters for ARK: Survival Evolved and Ascended servers. |
 | [Tools for FiveM](https://github.com/byteprinthq/cfxtools) | Resources, permissions, people and builds of a FiveM or RedM server, without editing files by hand. |
 | [Tools for Rust](https://github.com/byteprinthq/rusttools) | Wipes by plan and at once, plugins, settings, people and quick actions for Rust servers. |
+| [Palworld](https://github.com/byteprinthq/palworld) |  |
 | [Tools for Satisfactory](https://github.com/byteprinthq/satisfactorytools) | Claim the server, see how it is, keep its saves safe and change its settings, through the game's own API. |
 | [Terraria](https://github.com/byteprinthq/terraria) | Everything a Terraria server needs in one place: settings as forms, players and bans, worlds with a way back, mods and plugins, versions and events. |
 | [Tools for Project Zomboid](https://github.com/byteprinthq/zomboidtools) | Workshop mods in step, sandbox rules as a form, people, world resets with a way back and restarts for Project Zomboid servers. |
