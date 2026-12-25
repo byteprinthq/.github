@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="#install">Install</a> &nbsp;&nbsp;
+  <a href="https://byteprinthq.github.io/">Website with pictures</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/byteprint">The tool</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/roost">The look</a> &nbsp;&nbsp;
   <a href="#extensions">42 extensions</a> &nbsp;&nbsp;
