@@ -7,7 +7,7 @@
   <a href="https://byteprinthq.github.io/">Website with pictures</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/byteprint">The tool</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/roost">The look</a> &nbsp;&nbsp;
-  <a href="#extensions">42 extensions</a> &nbsp;&nbsp;
+  <a href="#extensions">43 extensions</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/starter">Build your own</a> &nbsp;&nbsp;
   <a href="#بالعربية">العربية</a>
 </p>
@@ -16,7 +16,7 @@
 
 Byteprint adds things to your **Pterodactyl v2** panel, and takes them away again. One command, `byp`, installs an extension, looks at your panel afterwards, and puts everything back if the panel does not answer any more.
 
-- **42 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
+- **43 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
 - **Roost**, a complete new look, with a studio where you press any part of the panel and change it
 - **A way back** before every change: `byp undo`
 - **A kit for builders**: start, try and pack your own extension
@@ -119,6 +119,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 | | What it does |
 |---|---|
 | [Plans](https://github.com/byteprinthq/plans) | Decide for each extension which games get it and how much of it. If you remove it, every extension works as it did before. |
+| [Fleet](https://github.com/byteprinthq/fleet) | Administrators work on many servers at once: move, resize, start, stop, suspend, with a plan first and a way back. |
 | [Insights](https://github.com/byteprinthq/insights) | What servers and nodes used over hours, days and weeks, and what follows from it. |
 | [Splitter](https://github.com/byteprinthq/splitter) | People make smaller servers out of one server and share its memory, processor and disk among them, never more than it was given. |
 | [Subdomains](https://github.com/byteprinthq/subdomains) | Players join at survival.example.com instead of an address with a port. People choose the name, the DNS records look after themselves. |
