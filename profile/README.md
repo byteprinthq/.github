@@ -7,7 +7,7 @@
   <a href="https://byteprinthq.github.io/">Website with pictures</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/byteprint">The tool</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/roost">The look</a> &nbsp;&nbsp;
-  <a href="#extensions">49 extensions</a> &nbsp;&nbsp;
+  <a href="#extensions">50 extensions</a> &nbsp;&nbsp;
   <a href="https://github.com/byteprinthq/starter">Build your own</a> &nbsp;&nbsp;
   <a href="#بالعربية">العربية</a>
 </p>
@@ -16,7 +16,7 @@
 
 Byteprint adds things to your **Pterodactyl v2** panel, and takes them away again. One command, `byp`, installs an extension, looks at your panel afterwards, and puts everything back if the panel does not answer any more.
 
-- **49 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
+- **50 extensions** for files, worlds, backups, players, plugins, domains, tickets and more, each with its own page and pictures
 - **Roost**, a complete new look, with a studio where you press any part of the panel and change it
 - **A way back** before every change: `byp undo`
 - **A kit for builders**: start, try and pack your own extension
@@ -100,6 +100,7 @@ Each has a repository with a picture of every feature, what it needs, and what i
 |---|---|
 | [Tools for ARK](https://github.com/byteprinthq/arktools) | Map, mods, rates, players, wipes and clusters for ARK: Survival Evolved and Ascended servers. |
 | [Tools for FiveM](https://github.com/byteprinthq/cfxtools) | Resources, permissions, people and builds of a FiveM or RedM server, without editing files by hand. |
+| [Factorio](https://github.com/byteprinthq/factorio) |  |
 | [Tools for Rust](https://github.com/byteprinthq/rusttools) | Wipes by plan and at once, plugins, settings, people and quick actions for Rust servers. |
 | [Palworld](https://github.com/byteprinthq/palworld) |  |
 | [Tools for Satisfactory](https://github.com/byteprinthq/satisfactorytools) | Claim the server, see how it is, keep its saves safe and change its settings, through the game's own API. |
